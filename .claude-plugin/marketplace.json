@@ -1,6 +1,8 @@
 {
   "name": "natcap",
   "owner": { "name": "Natural Capital Alliance" },
+  "version": "0.1a1",
+  "description": "Claude skills related to Ecosystem Services, the benefits of nature to people.",
   "plugins": [
     {
       "name": "InVEST",
