@@ -1,0 +1,16 @@
+{
+  "name": "natcap",
+  "owner": { "name": "Natural Capital Alliance" },
+  "plugins": [
+    {
+      "name": "InVEST",
+      "displayName": "InVEST: Integrated Valuation of Ecosystem Services and Tradeoffs",
+      "description": "Agent instructions for InVEST models",
+      "source": {
+        "source": "github",
+        "repo": "phargogh/invest",
+        "ref": "experimental/invest-agent-skills"
+      }
+    }
+  ]
+}
