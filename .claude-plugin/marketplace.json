@@ -9,8 +9,9 @@
       "displayName": "InVEST: Integrated Valuation of Ecosystem Services and Tradeoffs",
       "description": "Agent instructions for InVEST models",
       "source": {
-        "source": "github",
-        "repo": "phargogh/invest",
+        "source": "git-subdir",
+        "url": "https://github.com/phargogh/invest.git",
+        "path": "agent-plugin",
         "ref": "experimental/invest-agent-skills"
       }
     }
